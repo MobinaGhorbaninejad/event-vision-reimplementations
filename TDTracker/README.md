@@ -286,7 +286,7 @@ If you use this model in your research, please cite:
 
 For questions or issues:
 - GitHub: [StijnGroenen/GazeSCRNN](https://github.com/StijnGroenen/GazeSCRNN)
-- Implementation: Mobina (October 2025)
+- Reimplement by: Mobina (October 2025)
 
 ---
 
